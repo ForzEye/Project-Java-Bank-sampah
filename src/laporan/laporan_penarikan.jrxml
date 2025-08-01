@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a4c07987-0fce-4a94-96d5-2cf4bbd2d0f8">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from penarikan_tabungan]]>
+	</queryString>
+	<field name="id_penarikan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="id_nasabah" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="jumlah" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="97" splitType="Stretch">
+			<staticText>
+				<reportElement x="244" y="59" width="311" height="19" uuid="9f9db33b-b895-45cf-b9fc-9d2c2c5b3967"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Karawangkal, Purwokerto Utara, Banyumas, 53121]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="178" y="31" width="454" height="35" uuid="3fc5b382-9de1-4f1e-9b9e-c3258dbd2a44"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ADMINISTRASI BANK SAMPAH PURWOKERTO]]></text>
+			</staticText>
+			<image>
+				<reportElement x="29" y="-5" width="103" height="97" uuid="3bc85097-c921-43c8-9eac-620741584382"/>
+				<imageExpression><![CDATA["D:\\Folder Gilang\\TUGAS KULIAH\\SEMESTER 4\\Coding Java\\tubes\\src\\asset\\folder\\Asset 1.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="49" splitType="Stretch">
+			<staticText>
+				<reportElement x="2" y="0" width="800" height="48" uuid="12fa911c-f6d2-4d89-85dc-c02e4ff3ff51"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Barlow SemiBold" size="15" isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[LAPORAN PENARIKAN TABUNGAN]]></text>
+			</staticText>
+			<line>
+				<reportElement x="2" y="0" width="802" height="1" uuid="9066fba2-0f50-40d0-932e-5866a0a7305e"/>
+			</line>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="26" splitType="Stretch">
+			<staticText>
+				<reportElement mode="Opaque" x="0" y="0" width="160" height="20" forecolor="#FFFFFF" backcolor="#999999" uuid="ceb1ad12-b311-4af7-a0a6-e810d702229d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Penarikan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="160" y="0" width="160" height="20" forecolor="#FFFFFF" backcolor="#999999" uuid="dccb756e-cb8c-451c-9c78-91499fad0790"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ID Nasabah]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="320" y="0" width="160" height="20" forecolor="#FFFFFF" backcolor="#999999" uuid="30f9c0b7-5260-4eac-b9e6-9691a52e9bc7"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="480" y="0" width="160" height="20" forecolor="#FFFFFF" backcolor="#999999" uuid="13450e34-cf14-4997-b9d3-9ea63c5b6b1a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal]]></text>
+			</staticText>
+			<staticText>
+				<reportElement mode="Opaque" x="640" y="0" width="160" height="20" forecolor="#FFFFFF" backcolor="#999999" uuid="a11defa3-9023-440d-a5a5-6257dcef369c"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jumlah]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="90" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="160" height="20" uuid="ac9d8cc4-f11d-4e03-9357-afc7e41cd6d9"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{id_penarikan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="160" y="0" width="160" height="20" uuid="7677737b-b509-43cc-8e13-7744cb0a6ee4"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{id_nasabah}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="320" y="0" width="160" height="20" uuid="efa2afdc-c972-4d4b-8cb6-753fe9cf70ad"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{nama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="480" y="0" width="160" height="20" uuid="e0379eb4-9a32-42e1-be58-4902250455fa"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{tanggal}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="640" y="0" width="160" height="20" uuid="b6b4d134-0b6b-4c02-8478-91f49895fc91"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{jumlah}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch">
+			<line>
+				<reportElement x="-18" y="0" width="837" height="1" uuid="fe6c1005-b0e5-4a97-9fba-c279bb88a0d9"/>
+			</line>
+			<textField>
+				<reportElement x="0" y="34" width="100" height="20" uuid="530f3c3e-aa2f-4dba-8eb2-00e723cf8dc8"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="700" y="19" width="100" height="20" uuid="949ad467-3bc1-4740-bb02-cc5cefdbb898"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[Tanggal Cetak]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="700" y="34" width="100" height="20" uuid="c46046d6-9005-4612-8b2d-de057c4f3c7a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[new SimpleDateFormat("dd-MM-yyyy HH:mm:ss").format(new Date())]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
